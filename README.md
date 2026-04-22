@@ -5,8 +5,7 @@ A minimal full-stack personal finance tool built with **Next.js 15 (App Router)*
 ---
 
 ## Live demo
-
-> Add your Vercel URL here after deploying.
+https://fenmo-assignment-nu.vercel.app/
 
 ---
 
